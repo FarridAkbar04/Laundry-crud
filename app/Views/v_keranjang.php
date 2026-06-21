@@ -1,3 +1,4 @@
-ini halaman keranjang<br>
-<a href="/produk">ke halaman produk</a><br>
-<a href="/">ke halaman home</a>
+<?= $this->extend('layout') ?>
+<?= $this->section('content') ?>
+ini halaman keranjang
+<?= $this->endSection() ?>
